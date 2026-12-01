@@ -1,0 +1,6 @@
+1.tictactoe-basecode.py : basic tictactoe using python
+2.tictactoe-base gui.py : basic python based
+3.tic_tac_toe-gui(ai).py : improved version using ai for theme
+4.TicTacToe.exe : Executable version 
+command : py -m pip install pyinstaller
+	  py -m PyInstaller --onefile --windowed --name TicTacToe tic_tac_toe-gui(ai).py
